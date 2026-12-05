@@ -33,8 +33,8 @@ int servoPin = 2;
 Servo myServo;
 
 // Wifi Hotspot
-const char* ssid = "ROBOT ESP32";
-const char* password = "12345678";
+const char* ssid = "YOUR_SSID";      //  Set "your" Wi-Fi credentials
+const char* password = "YOUR_PASSWORD";
 
 // Web Server
 WebServer server(80);
