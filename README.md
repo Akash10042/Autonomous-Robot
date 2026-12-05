@@ -28,6 +28,11 @@ Install these via the Arduino IDE Library Manager:
 - `Adafruit GFX Library`
 - `Adafruit SSD1306`
 
+Built-in ESP32 core libraries used:
+- `Wire`
+- `WiFi`
+- `WebServer`
+
 ## Setup and Usage
 
 1. Wire the components according to the attached schematics.
