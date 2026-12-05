@@ -12,7 +12,7 @@ An ESP32 robot car that supports both manual Wi-Fi control via a web browser and
 ## Hardware Required
 
 - ESP32 Development Board
-- Dual H-Bridge Motor Driver (L298N or MX1508)
+- Dual H-Bridge Motor Driver
 - DC Gear Motors and Chassis
 - HC-SR04 Ultrasonic Sensor
 - SG90 Micro Servo Motor
