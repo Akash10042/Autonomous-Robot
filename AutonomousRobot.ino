@@ -643,7 +643,7 @@ void setup() {
   //  Website routes
   server.on("/", handleRoot);
 
-  server.on("/move", handleMove);
+  server.on("/move", manualOperation);
 
   server.on("/stop", handleStop);
 
